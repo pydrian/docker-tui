@@ -1,0 +1,32 @@
+[project]
+name = "docker-tui"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "docker>=7.1.0",
+    "textual>=6.8.0",
+    "types-docker>=7.1.0.20251202",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.19.0",
+    "ruff>=0.14.8",
+    "textual-dev>=1.8.0",
+]
+
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "C90", "B", "B9", "I"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+
+[tool.mypy]
+strict = true
+ignore_missing_imports = true
