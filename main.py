@@ -1,3 +1,5 @@
+# Application entrypoint
+
 from textual.app import App
 
 from views.containers import ContainersScreen
